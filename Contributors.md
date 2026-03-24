@@ -79,6 +79,7 @@ Arman P
 - [Nathaniel Marin](https://github.com/HorrySheet11)
 - [Deepthikaa Nandhakumar](https://github.com/deepthikaa77)
 - [Aya Driouche](https://github.com/aya119119)
+- [Olatemilode](https://github.com/olatemilode
 - [Ben Cruwys](https://github.com/bencruwys)
 - [KrishnaKumarSethi](https://github.com/krishnakumarsethi)
 - [Alex Nguyen](https://github.com/AlexNg92)
@@ -146,6 +147,7 @@ Arman P
 - [Paul Duthu](https://github.com/PaulDuthu)
 - [Piyush Kanti Chanda] (https://github.com/piyushka-ally)
 - [Khalil Khamassi](https://github.com/khalilkhamassi62-oss)
+- [Rajeev](https://github.com/24f1002713)
 - [Sai Hruday Reddy N](https://github.com/EpicCoder1234)
 - [Atul Pandey](https://github.com/atulpandey9)
 - [Gayathri R](https://github.com/Gayathri17Ramesh)
@@ -2129,3 +2131,4 @@ Merjen Amanmuradova
 - [Venkata Ganapathi Subramanian](https://github.com/VENKATA080305)
 - [Adullah Kamel] (https://github.com/Abdullahkamell)
 - [D4ndyy] (https://github.com/D4ndyy)
+- [Sanjeev Uppu](https://github.com/Sanjeev-Uppu)
